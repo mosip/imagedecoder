@@ -75,7 +75,7 @@
 
 		<!-- ── MOSIP (external — no kernel-bom) ─────────────────────────────── -->
 		<!-- commons/kernel must be installed locally (or snapshot repo) for this SNAPSHOT. -->
-		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
+		<kernel.core.version>1.4.0-SNAPSHOT</kernel.core.version>
 		<!-- This reactor library version (sample pins the same). -->
 		<mosip.imagedecoder.version>${project.version}</mosip.imagedecoder.version>
 	</properties>
